@@ -1,0 +1,6 @@
+{
+  "name": "Af-Soomaali AI",
+  "description": "A Somali AI chatbot that converses naturally in Somali, reflecting Somali culture and identity.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
